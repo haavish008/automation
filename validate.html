@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>DFA/NFA Validation</title>
+
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- MAIN VALIDATION CARD -->
+
+    <div class="main-card mt-5 text-center">
+
+        <h1 class="mb-4">
+            DFA / NFA Validation Result
+        </h1>
+
+        <h3>
+            Input String:
+        </h3>
+
+        <div class="data-item mt-3">
+            {{ test_string }}
+        </div>
+
+        <h3 class="mt-5">
+            Validation Result:
+        </h3>
+
+        <div class="data-item mt-3">
+            {{ result }}
+        </div>
+
+    </div>
+
+    <!-- DFA STATE TRANSITION -->
+
+    <div class="main-card mt-5">
+
+        <h2 class="text-center mb-4">
+            DFA State Transition Visualization
+        </h2>
+
+        <div class="fs-4 text-center">
+
+            q0
+            <br>↓<br>
+
+            Read Input Characters
+            <br>↓<br>
+
+            Pattern Matching State
+            <br>↓<br>
+
+            Validation State
+            <br>↓<br>
+
+            {% if 'ACCEPT' in result %}
+
+                <span style="color:lightgreen; font-weight:bold;">
+
+                    ACCEPT STATE ✅
+
+                </span>
+
+            {% else %}
+
+                <span style="color:red; font-weight:bold;">
+
+                    REJECT STATE ❌
+
+                </span>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+    <!-- STEP-BY-STEP VALIDATION -->
+
+    <div class="main-card mt-5">
+
+        <h2 class="text-center mb-4">
+            Step-by-Step Automata Validation
+        </h2>
+
+        <div class="data-card">
+
+            {% for step in steps %}
+
+                <div class="data-item">
+
+                    {{ step }}
+
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+    <!-- EXPLANATION PANEL -->
+
+    <div class="main-card mt-5">
+
+        <h2 class="text-center mb-4">
+            Validation Explanation
+        </h2>
+
+        <p class="fs-5 text-center">
+
+            The system uses Regular Expressions
+            and DFA/NFA style state transitions
+            to determine whether the input string
+            belongs to a valid regular language.
+
+            <br><br>
+
+            Valid patterns move to ACCEPT STATE,
+            while invalid patterns move to
+            REJECT STATE.
+
+        </p>
+
+    </div>
+
+    <!-- BACK BUTTON -->
+
+    <div class="text-center mt-5 mb-5">
+
+        <a href="/" class="btn btn-primary btn-lg">
+
+            Back to Home
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

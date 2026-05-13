@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Automata Pattern Recognition System</title>
+
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+    <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="container-fluid">
+        <span class="navbar-brand">
+            Automata Regex Dashboard
+        </span>
+    </div>
+</nav>
+
+<div class="container">
+
+    <div class="hero">
+
+        <h1>
+            Automata-Based Intelligent Pattern Recognition System
+        </h1>
+
+        <p>
+            Web Scraping + Regex + Formal Language Theory + DFA/NFA Concepts
+        </p>
+
+    </div>
+
+    <div class="main-card">
+
+        <form action="/extract" method="POST">
+
+            <label class="form-label fs-4">
+                Enter Website URL
+            </label>
+
+            <input
+                type="text"
+                name="url"
+                class="form-control"
+                placeholder="https://example.com"
+                required
+            >
+
+            <button class="btn-custom">
+                Extract Data
+            </button>
+
+        </form>
+        <hr class="mt-5">
+
+<h2 class="mt-5 text-center">
+    Interactive DFA / NFA Validation
+</h2>
+
+<form action="/validate" method="POST">
+
+    <label class="form-label fs-5 mt-4">
+        Enter Any String
+    </label>
+
+    <input
+        type="text"
+        name="test_string"
+        class="form-control"
+        placeholder="Example: abc@gmail.com"
+        required
+    >
+
+    <button class="btn-custom">
+        Validate String
+    </button>
+
+</form>
+
+    </div>
+
+</div>
+<div class="container mt-5">
+
+    <div class="row">
+
+        <div class="col-md-6">
+
+            <div class="main-card">
+
+                <h2>
+                    What is Regular Expression?
+                </h2>
+
+                <p class="mt-3">
+                    Regular Expressions (Regex) are symbolic notations used
+                    to define patterns inside strings. In Formal Language
+                    Theory, regex represents Regular Languages which are
+                    recognized using Finite Automata such as DFA and NFA.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-6">
+
+            <div class="main-card">
+
+                <h2>
+                    DFA & NFA Connection
+                </h2>
+
+                <p class="mt-3">
+                    The regex engine internally performs state transitions
+                    similar to Deterministic and Non-Deterministic Finite
+                    Automata. Each pattern match moves through states
+                    until reaching an accept or reject state.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="container mt-5">
+
+    <div class="main-card">
+
+        <h2 class="text-center mb-4">
+            System Workflow
+        </h2>
+
+        <div class="text-center fs-4">
+
+            Input HTML/Text
+            <br>↓<br>
+
+            Regex Pattern Matching
+            <br>↓<br>
+
+            DFA/NFA State Processing
+            <br>↓<br>
+
+            Lexical Analysis
+            <br>↓<br>
+
+            Extracted Structured Data
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="container mt-5">
+
+    <h1 class="text-center mb-5">
+        Core Project Features
+    </h1>
+
+    <div class="row">
+
+        <div class="col-md-3">
+
+            <div class="stats-card">
+
+                <h2>Regex</h2>
+
+                <p>
+                    Pattern Recognition Engine
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="stats-card">
+
+                <h2>DFA</h2>
+
+                <p>
+                    Deterministic State Matching
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="stats-card">
+
+                <h2>NFA</h2>
+
+                <p>
+                    Non-Deterministic Processing
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="stats-card">
+
+                <h2>Lexer</h2>
+
+                <p>
+                    Token & String Analysis
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="container mt-5">
+
+    <div class="main-card">
+
+        <h2 class="text-center">
+            Formal Language Theory Concepts Used
+        </h2>
+
+        <ul class="mt-4 fs-5">
+
+            <li>Regular Expressions</li>
+
+            <li>Regular Languages</li>
+
+            <li>Finite Automata (DFA/NFA)</li>
+
+            <li>Pattern Recognition</li>
+
+            <li>State Transition Systems</li>
+
+            <li>Lexical Analysis</li>
+
+            <li>Token Extraction</li>
+
+            <li>String Validation</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    <!-- HOW TO USE -->
+
+<div class="container mt-5">
+
+    <div class="main-card">
+
+        <h1 class="text-center mb-4">
+            How This System Works
+        </h1>
+
+        <div class="fs-5 text-center">
+
+            1. Enter a large website URL containing raw HTML/text data.
+            <br><br>
+
+            2. The lexical scanner processes the web content.
+            <br><br>
+
+            3. Regular expressions perform DFA/NFA style validation.
+            <br><br>
+
+            4. Accepted and rejected lexical tokens are generated.
+            <br><br>
+
+            5. Structured output dashboard visualizes the results.
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- PROJECT PURPOSE -->
+
+<div class="container mt-5">
+
+    <div class="main-card">
+
+        <h1 class="text-center mb-4">
+            Purpose of the Project
+        </h1>
+
+        <p class="fs-5 text-center">
+
+            This project demonstrates how Formal Language
+            and Automata Theory concepts can be applied
+            for intelligent lexical pattern recognition
+            from large-scale web textual data.
+
+            <br><br>
+
+            The system combines:
+            Regular Expressions,
+            Lexical Analysis,
+            DFA/NFA Validation,
+            and Structured Token Generation.
+
+        </p>
+
+    </div>
+
+</div>
+    Final Year Project • Formal Language & Automata Theory
+</div>
+
+</body>
+</html>
